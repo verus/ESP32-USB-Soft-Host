@@ -3,7 +3,7 @@
 #endif
 
 #include <ESP32-Chimera-Core.h> // http://librarymanager#esp32-chimera-core + http://librarymanager#lovyangfx
-#include <ESP32-USBSoftHost.hpp> // https://github.com/tobozo/ESP32-USB-Soft-Host
+#include <ESP32-USB-Soft-Host.h> // https://github.com/tobozo/ESP32-USB-Soft-Host
 #include "usbkbd.h" // KeyboardReportParser
 #include "C64_UI.h" // fancy keyboard demo
 #include "kbdparser.h"
